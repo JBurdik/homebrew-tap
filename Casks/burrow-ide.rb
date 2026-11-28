@@ -1,6 +1,6 @@
 cask "burrow-ide" do
-  version "1.4.2"
-  sha256 "e1b9463ae9171f65c32cd46cb4b6ec31a3f32a2706b93e4bb3fa94fad47ad04a"
+  version "1.5.0"
+  sha256 "59c4795f2d09754ff1dcd14cbf0cd8bd313b6e017e46b6d7220fffbfb168a55f"
 
   url "https://github.com/JBurdik/burrow-wails/releases/download/v#{version}/Burrow_#{version}_aarch64.dmg"
   name "Burrow"
