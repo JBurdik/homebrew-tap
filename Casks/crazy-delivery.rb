@@ -1,6 +1,6 @@
 cask "crazy-delivery" do
-  version "0.8.1"
-  sha256 "f8d3106877db0501adaef5a523b2f39d7b884e91d18a669344ad941392e4e64a"
+  version "0.9.0"
+  sha256 "8bbb6bcde8a6c24813a71b061064288fb67df57fe62259f4ed2ec5d6be395105"
 
   url "https://github.com/JBurdik/homebrew-tap/releases/download/crazy-delivery-v#{version}/Crazy-Delivery-mac.zip"
   name "Crazy Delivery"
