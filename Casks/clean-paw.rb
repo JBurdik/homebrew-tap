@@ -8,7 +8,7 @@ cask "clean-paw" do
   homepage "https://github.com/JBurdik/homebrew-tap"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Clean Paw.app"
 
