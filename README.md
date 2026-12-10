@@ -36,8 +36,8 @@ Or skip the tap step and install directly, e.g. `brew install --cask jburdik/tap
       <img src="assets/burrow.png" width="96" alt="Burrow icon" />
       <h3>Burrow</h3>
       <p>Multi-workspace IDE shell for running AI coding agents side by side.</p>
-      <pre lang="sh">brew install --cask jburdik/tap/burrow-ide</pre>
-      <sub>macOS 12+ · Apple Silicon · updates itself · <a href="https://github.com/JBurdik/burrow-wails">source</a></sub>
+      <p><code>brew install --cask jburdik/tap/burrow-ide</code></p>
+      <p>macOS 12+ · Apple Silicon · updates itself · <a href="https://github.com/JBurdik/burrow-wails">source</a></p>
       <br /><br />
     </td>
     <td width="50%" valign="top" align="center">
@@ -45,8 +45,8 @@ Or skip the tap step and install directly, e.g. `brew install --cask jburdik/tap
       <img src="assets/burrowbar.png" width="96" alt="Burrowbar icon" />
       <h3>Burrowbar</h3>
       <p>Menu bar toolbox: dev ports, VPN, meeting recorder, screen ink and a tiling window manager.</p>
-      <pre lang="sh">brew install --cask jburdik/tap/burrowbar</pre>
-      <sub>macOS 12+ · Apple Silicon · adds the <code>bu</code> CLI</sub>
+      <p><code>brew install --cask jburdik/tap/burrowbar</code></p>
+      <p>macOS 12+ · Apple Silicon · adds the <code>bu</code> CLI</p>
       <br /><br />
     </td>
   </tr>
@@ -56,8 +56,8 @@ Or skip the tap step and install directly, e.g. `brew install --cask jburdik/tap
       <img src="assets/clean-paw.png" width="96" alt="Clean Paw icon" />
       <h3>Clean Paw</h3>
       <p>Friendly disk cleaner with a paw mascot. Clears caches, build leftovers and old app remains.</p>
-      <pre lang="sh">brew install --cask jburdik/tap/clean-paw</pre>
-      <sub>macOS 14+ · Apple Silicon · wants Full Disk Access</sub>
+      <p><code>brew install --cask jburdik/tap/clean-paw</code></p>
+      <p>macOS 14+ · Apple Silicon · wants Full Disk Access</p>
       <br /><br />
     </td>
     <td width="50%" valign="top" align="center">
@@ -65,8 +65,8 @@ Or skip the tap step and install directly, e.g. `brew install --cask jburdik/tap
       <img src="assets/crazy-delivery.png" width="96" alt="Crazy Delivery icon" />
       <h3>Crazy Delivery</h3>
       <p>Arcade delivery game with a mystery twist, set in Vysoké Mýto.</p>
-      <pre lang="sh">brew install --cask jburdik/tap/crazy-delivery</pre>
-      <sub>Apple Silicon + Intel · <a href="https://delivery.burdych.net/">play in the browser</a> · <a href="https://delivery.burdych.net/download">direct download</a></sub>
+      <p><code>brew install --cask jburdik/tap/crazy-delivery</code></p>
+      <p>Apple Silicon + Intel · <a href="https://delivery.burdych.net/">play in the browser</a> · <a href="https://delivery.burdych.net/download">direct download</a></p>
       <br /><br />
     </td>
   </tr>
