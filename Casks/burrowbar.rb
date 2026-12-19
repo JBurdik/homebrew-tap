@@ -1,6 +1,6 @@
 cask "burrowbar" do
-  version "0.2.0"
-  sha256 "d55da6536096bda991d5daa6e85f77ad7bfd10d20a41449d5b3823929f817f3e"
+  version "0.3.0"
+  sha256 "63d3cd81383ba980548f0e4de645b34a41c22d14c4f6e713893b55d73d78efaa"
 
   url "https://github.com/JBurdik/homebrew-tap/releases/download/burrowbar-v#{version}/Burrowbar-mac.zip"
   name "Burrowbar"
